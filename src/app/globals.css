@@ -1,9 +1,15 @@
 @import "tailwindcss";
 
 @theme {
-    --color-primary: pink;
+    --color-primary: #0052cc;
+    --color-on-primary: white;
+    --color-title:#6554c0;
+    --color-guideline: #36b37e;
+    --color-secondary: #36b37e;
     --color-font-base: #9999;
     --color-teal: teal;
     --color-brand: #0052cc;
+    --color-alert: #ff5630;
+    --color-on-alert: white;
 }
 
