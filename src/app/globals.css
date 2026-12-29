@@ -1,2 +1,9 @@
 @import "tailwindcss";
 
+@theme {
+    --color-primary: pink;
+    --color-font-base: #9999;
+    --color-teal: teal;
+    --color-brand: #0052cc;
+}
+
