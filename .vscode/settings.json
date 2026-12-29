@@ -1,0 +1,16 @@
+{
+  // 저장할 때마다 코드 정리
+  "editor.formatOnSave": true,
+
+  // 코드 정리는 Prettier 확장에 맡기기
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+
+  // 파일마다 어떤 언어로 볼지 정하기
+  "files.associations": {
+    // CSS 파일에서 @theme, @apply 같은 Tailwind 문법을 오류로 표시하지 않기
+    "*.css": "tailwindcss",
+
+    // .prettierrc에 적은 # 주석을 오류로 표시하지 않기
+    ".prettierrc": "yaml"
+  }
+}

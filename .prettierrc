@@ -1,0 +1,7 @@
+{
+  # Tailwind 클래스 순서를 정리하는 플러그인 켜기
+  "plugins": ["prettier-plugin-tailwindcss"],
+
+  # 우리가 만든 토큰과 클래스도 알 수 있게 CSS 파일 위치 알려 주기
+  "tailwindStylesheet": "./src/app/globals.css",
+}
