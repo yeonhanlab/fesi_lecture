@@ -12,11 +12,11 @@ type ButtonProps = React.ComponentProps<"button"> & {
     variant?: keyof typeof buttonVariants;
 };
 
-const Button = ({ variant = "primary", className = "", ...props }: ButtonProps) => {
+const Button = ({ variant = "primary", className = "", disabled, ...props }: ButtonProps) => {
     return (
         <button
             type="button"
-            className={`rounded-md px-4 py-2 ${buttonVariants[variant]} ${className}`}
+            className={`rounded-md px-4 py-2 ${ disabled ? "opacity-40" : "" } ${buttonVariants[variant]} ${className}`}
             {...props}
         />
     );
@@ -25,7 +25,7 @@ const Button = ({ variant = "primary", className = "", ...props }: ButtonProps) 
 export default function ButtonPage() {
     return (
         <main className="flex h-screen items-center justify-center gap-3">
-            <Button>Default</Button>
+            <Button disabled>Default</Button>
             <Button variant="secondary">Secondary</Button>
             <Button variant="destructive">Destructive</Button>
             <Button variant="outline">Outline</Button>
